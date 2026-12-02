@@ -117,6 +117,18 @@
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🖥 R / Hosting
+Старий телефон Redmi на postmarketOS став особистим сервером. Панель керування в стилі Apple: сайти з HTTPS через Tailscale, файловий менеджер, резервні копії й кошик, боти Telegram і Discord з автоперезапуском, акаунти для друзів з лімітом місця та підтвердженням пошти.
+
+`Go` `Linux` `postmarketOS` `Tailscale` `HTML` `CSS` `JavaScript` `Telegram Bot`
+
+🔒 Працює на моєму телефоні · доступ лише для своїх
+
+</td>
+</tr>
 </table>
 
 ### 🔧 Залізо
