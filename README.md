@@ -18,7 +18,7 @@
 ## 🧑‍💻 Про мене
 
 - 🎓 Студент **Львівської політехніки**, вчуся на будівельника
-- 🪟 Пишу **Windows-програми** на C# і Electron — з гарним інтерфейсом, українською та з автооновленнями
+- 🪟 Пишу **Windows-програми** на C#, C++ і Electron — з гарним інтерфейсом, українською та з автооновленнями
 - 🤖 Працюю з **локальним ШІ**: Ollama, моделі на своєму ПК, агенти, що самі пишуть і тестують код
 - 📱 Тримаю **власний хостинг** на старому Redmi Note 7 з Linux — сайти, файли й боти працюють 24/7
 - 🌐 Роблю **сайти й вебсервіси** на чистому HTML/CSS/JS і публікую на GitHub Pages
@@ -32,6 +32,8 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WinForms](https://img.shields.io/badge/WinForms-0078D4?style=flat-square&logo=windows&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Win32](https://img.shields.io/badge/Win32_API-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -142,6 +144,16 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🖱 [Авто клікер](https://github.com/Dimonchikk/AvtoKliker) <img src="https://img.shields.io/badge/NEW-22c55e?style=flat-square" alt="new">
+Клікає за тебе — швидко й точно. Інтервал від 1 мс, будь-яка кнопка миші, клік під курсором або в заданій точці, гаряча клавіша F6. Лише ~300 КБ, без встановлення й реклами.
+
+`C++` `Win32` `GDI+`
+
+[⬇️ Завантажити](https://github.com/Dimonchikk/AvtoKliker/releases/latest) · [🌐 Сайт](https://dimonchikk.github.io/AvtoKliker/)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🧮 [Калькулятор Poizon](https://github.com/Dimonchikk/calculator)
 Скільки насправді коштуватиме товар з Poizon у гривнях: живий курс Monobank, комісія, розбивка суми й попередження про мито.
 
@@ -150,14 +162,14 @@
 [🧮 Відкрити калькулятор](https://dimonchikk.github.io/calculator/)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
 
 ### ✦ [ProjectHub](https://github.com/Dimonchikk/ProjectHub)
 Моє портфоліо: усі проєкти на одній сторінці з фільтрами за категоріями й пошуком.
 
-`HTML` `CSS` `JavaScript`
-
-[🌐 Відкрити ProjectHub](https://dimonchikk.github.io/ProjectHub/)
+`HTML` `CSS` `JavaScript` · [🌐 Відкрити ProjectHub](https://dimonchikk.github.io/ProjectHub/)
 
 </td>
 </tr>
