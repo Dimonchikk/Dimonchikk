@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="44" viewBox="0 0 640 44">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <clipPath id="c1"><rect y="0" height="44" x="320" width="0"><animate attributeName="x" values="320;0;0" keyTimes="0;0.08;1" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="width" values="0;640;640" keyTimes="0;0.08;1" dur="12s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c2"><rect y="0" height="44" x="320" width="0"><animate attributeName="x" values="320;0;0" keyTimes="0;0.08;1" dur="12s" begin="3s" repeatCount="indefinite"/><animate attributeName="width" values="0;640;640" keyTimes="0;0.08;1" dur="12s" begin="3s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c3"><rect y="0" height="44" x="320" width="0"><animate attributeName="x" values="320;0;0" keyTimes="0;0.08;1" dur="12s" begin="6s" repeatCount="indefinite"/><animate attributeName="width" values="0;640;640" keyTimes="0;0.08;1" dur="12s" begin="6s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c4"><rect y="0" height="44" x="320" width="0"><animate attributeName="x" values="320;0;0" keyTimes="0;0.08;1" dur="12s" begin="9s" repeatCount="indefinite"/><animate attributeName="width" values="0;640;640" keyTimes="0;0.08;1" dur="12s" begin="9s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>text{font-family:'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif;font-size:22px;font-weight:600}</style>
+  <g opacity="0" clip-path="url(#c1)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.23;0.25;1" dur="12s" begin="0s" repeatCount="indefinite"/><text x="320" y="29" text-anchor="middle" fill="url(#g)">🪟 Роблю програми для Windows на C#</text></g>
+  <g opacity="0" clip-path="url(#c2)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.23;0.25;1" dur="12s" begin="3s" repeatCount="indefinite"/><text x="320" y="29" text-anchor="middle" fill="url(#g)">🤖 Запускаю нейромережі локально на ПК</text></g>
+  <g opacity="0" clip-path="url(#c3)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.23;0.25;1" dur="12s" begin="6s" repeatCount="indefinite"/><text x="320" y="29" text-anchor="middle" fill="url(#g)">📱 Тримаю свій хостинг на телефоні з Linux</text></g>
+  <g opacity="0" clip-path="url(#c4)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.23;0.25;1" dur="12s" begin="9s" repeatCount="indefinite"/><text x="320" y="29" text-anchor="middle" fill="url(#g)">⚙️ Автоматизую все, що повторюється</text></g>
+</svg>
